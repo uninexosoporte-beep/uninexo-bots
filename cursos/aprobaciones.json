@@ -1835,6 +1835,57 @@
    "estado": "pendiente",
    "mensaje": 230,
    "enviado": "2026-12-01"
+  },
+  "b65cc0e07d0c": {
+   "doc": {
+    "name": "Peruanos podrán estudiar en Suecia con becas de la Universidad Tecnológica de Luleå",
+    "career": "Tecnología e Informática",
+    "region": "Todo el país",
+    "tipo": "beca",
+    "enlaceOficial": "https://www.gob.pe/institucion/pronabec/noticias/1483770-peruanos-podran-estudiar-en-suecia-con-becas-de-la-universidad-tecnologica-de-lulea",
+    "institucion": "PRONABEC",
+    "gratuito": true,
+    "description": "Peruanos podrán estudiar en Suecia con becas de la Universidad Tecnológica de Luleå - Noticias - Programa Nacional de Becas y Crédito Educativo - Plataforma del Estado Peruano Saltar a contenido principal Concursos vigentes por becas y créditos Pronabec Leer aviso completo Cerrar aviso Texto de búsq Detectada automáticamente el 03/12/2026 en gob.pe (PRONABEC), publicada el 02/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Tecnología e Informática",
+    "fechaLimite": "2027-02-28"
+   },
+   "estado": "pendiente",
+   "mensaje": 234,
+   "enviado": "2026-12-03"
+  },
+  "9280382efec7": {
+   "doc": {
+    "name": "Coneaces presentará nuevo modelo para evaluar la formación de profesionales técnicos de salud",
+    "career": "Salud",
+    "region": "Todo el país",
+    "tipo": "curso",
+    "enlaceOficial": "https://www.gob.pe/institucion/sineace/noticias/1483964-coneaces-presentara-nuevo-modelo-para-evaluar-la-formacion-de-profesionales-tecnicos-de-salud",
+    "institucion": "SINEACE",
+    "gratuito": false,
+    "description": "Coneaces presentará nuevo modelo para evaluar la formación de profesionales técnicos de salud - Noticias - Sistema Nacional de Evaluación, Acreditación y Certificación de la Calidad Educativa - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MI Detectada automáticamente el 03/12/2026 en gob.pe (SINEACE), publicada el 02/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Salud",
+    "costoTexto": "Por confirmar",
+    "modalidad": "presencial"
+   },
+   "estado": "pendiente",
+   "mensaje": 235,
+   "enviado": "2026-12-03"
+  },
+  "df590a7cf8d2": {
+   "doc": {
+    "name": "Pronabec recibe reconocimiento por programa de voluntariado que promueve permanencia de becarios",
+    "career": "Tecnología e Informática",
+    "region": "Todo el país",
+    "tipo": "voluntariado",
+    "enlaceOficial": "https://www.gob.pe/institucion/pronabec/noticias/1483592-pronabec-recibe-reconocimiento-por-programa-de-voluntariado-que-promueve-permanencia-de-becarios",
+    "institucion": "PRONABEC",
+    "gratuito": true,
+    "description": "Pronabec recibe reconocimiento por programa de voluntariado que promueve permanencia de becarios - Noticias - Programa Nacional de Becas y Crédito Educativo - Plataforma del Estado Peruano Saltar a contenido principal Concursos vigentes por becas y créditos Pronabec Leer aviso completo Cerrar aviso Detectada automáticamente el 03/12/2026 en gob.pe (PRONABEC), publicada el 02/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Tecnología e Informática"
+   },
+   "estado": "pendiente",
+   "mensaje": 236,
+   "enviado": "2026-12-03"
   }
  }
 }
