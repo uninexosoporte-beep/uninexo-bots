@@ -1886,6 +1886,89 @@
    "estado": "pendiente",
    "mensaje": 236,
    "enviado": "2026-12-03"
+  },
+  "22c409ed5827": {
+   "doc": {
+    "name": "Más de 3000 peruanos de distritos de frontera rindieron examen nacional de Beca 18",
+    "career": "Tecnología e Informática",
+    "region": "Todo el país",
+    "tipo": "beca",
+    "enlaceOficial": "https://www.gob.pe/institucion/pronabec/noticias/1484052-mas-de-3000-peruanos-de-distritos-de-frontera-rindieron-examen-nacional-de-beca-18",
+    "institucion": "PRONABEC",
+    "gratuito": true,
+    "description": "Más de 3000 peruanos de distritos de frontera rindieron examen nacional de Beca 18 - Noticias - Programa Nacional de Becas y Crédito Educativo - Plataforma del Estado Peruano Saltar a contenido principal Concursos vigentes por becas y créditos Pronabec Leer aviso completo Cerrar aviso Texto de búsqu Detectada automáticamente el 04/12/2026 en gob.pe (PRONABEC), publicada el 03/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Tecnología e Informática"
+   },
+   "estado": "pendiente",
+   "mensaje": 240,
+   "enviado": "2026-12-04"
+  },
+  "cf9f13c18dc3": {
+   "doc": {
+    "name": "¡Más capacitación para fortalecer el agro! INIA lanza plataforma para afianzar conocimientos de extensionistas y productores",
+    "career": "Agropecuaria y Ambiente",
+    "region": "Todo el país",
+    "tipo": "curso",
+    "enlaceOficial": "https://www.gob.pe/institucion/inia/noticias/1484127-mas-capacitacion-para-fortalecer-el-agro-inia-lanza-plataforma-para-afianzar-conocimientos-de-extensionistas-y-productores",
+    "institucion": "INIA",
+    "gratuito": true,
+    "description": "¡Más capacitación para fortalecer el agro! INIA lanza plataforma para afianzar conocimientos de extensionistas y productores - Noticias - Instituto Nacional de Innovación Agraria - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MIDAGRI INIA No Detectada automáticamente el 04/12/2026 en gob.pe (INIA), publicada el 03/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Agropecuaria y Ambiente",
+    "modalidad": "virtual"
+   },
+   "estado": "pendiente",
+   "mensaje": 241,
+   "enviado": "2026-12-04"
+  },
+  "07bbd4917992": {
+   "doc": {
+    "name": "Vraem: DEVIDA promueve valores y habilidades socioemocionales en niños y adolescentes mediante talleres artísticos",
+    "career": "Empleabilidad y Desarrollo Personal",
+    "region": "Todo el país",
+    "tipo": "taller",
+    "enlaceOficial": "https://www.gob.pe/institucion/devida/noticias/1484117-vraem-devida-promueve-valores-y-habilidades-socioemocionales-en-ninos-y-adolescentes-mediante-talleres-artisticos",
+    "institucion": "DEVIDA",
+    "gratuito": false,
+    "description": "Vraem: DEVIDA promueve valores y habilidades socioemocionales en niños y adolescentes mediante talleres artísticos - Noticias - Comisión Nacional para el Desarrollo y Vida sin Drogas - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado PCM DEVIDA Detectada automáticamente el 04/12/2026 en gob.pe (DEVIDA), publicada el 03/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Empleabilidad y Desarrollo Personal",
+    "costoTexto": "Por confirmar"
+   },
+   "estado": "pendiente",
+   "mensaje": 242,
+   "enviado": "2026-12-04"
+  },
+  "26d913e7420c": {
+   "doc": {
+    "name": "Webinar gratuito «Seguridad en electrodomésticos»",
+    "career": "Todas las carreras",
+    "region": "Todo el país",
+    "tipo": "webinar",
+    "enlaceOficial": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/147454-webinar-gratuito-seguridad-en-electrodomesticos",
+    "institucion": "INACAL",
+    "gratuito": true,
+    "description": "Webinar gratuito «Seguridad en electrodomésticos» - Campañas - Instituto Nacional de Calidad - Plataforma del Estado Peruano Saltar a contenido principal Normas FEN - Fenómeno del Niño Leer aviso completo Cerrar aviso Texto de búsqueda en gob.pe Inicio El Estado PRODUCE INACAL Campañas y eventos Web Detectada automáticamente el 04/12/2026 en gob.pe (INACAL), publicada el 04/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "modalidad": "virtual"
+   },
+   "estado": "pendiente",
+   "mensaje": 243,
+   "enviado": "2026-12-04"
+  },
+  "7e3f6c6cc6d6": {
+   "doc": {
+    "name": "Charla virtual: ¿Cómo tramitar un certificado de origen para exportar textiles?",
+    "career": "Tecnología e Informática",
+    "region": "Todo el país",
+    "tipo": "webinar",
+    "enlaceOficial": "https://www.gob.pe/institucion/citetextilcamelidos-puno/campa%C3%B1as/147437-charla-virtual-como-tramitar-un-certificado-de-origen-para-exportar-textiles",
+    "institucion": "CITETEXTILCAMELIDOS PUNO",
+    "gratuito": true,
+    "description": "Charla virtual: ¿Cómo tramitar un certificado de origen para exportar textiles? - Campañas - Centro de Innovación Productiva y Transferencia Tecnológica Textil Camélidos Puno - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado ITP CITEtextil Camé Detectada automáticamente el 04/12/2026 en gob.pe (CITETEXTILCAMELIDOS PUNO), publicada el 03/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Tecnología e Informática",
+    "modalidad": "virtual"
+   },
+   "estado": "pendiente",
+   "mensaje": 244,
+   "enviado": "2026-12-04"
   }
  }
 }
