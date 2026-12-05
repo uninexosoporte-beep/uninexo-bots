@@ -854,7 +854,7 @@
     "area": "Educación",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 141,
    "enviado": "2026-11-20"
   },
@@ -871,7 +871,7 @@
     "area": "Tecnología e Informática",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 142,
    "enviado": "2026-11-20"
   },
@@ -888,7 +888,7 @@
     "fechaLimite": "2026-12-11",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 143,
    "enviado": "2026-11-20"
   },
@@ -905,7 +905,7 @@
     "area": "Salud",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 144,
    "enviado": "2026-11-20"
   },
@@ -922,7 +922,7 @@
     "area": "Idiomas",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 145,
    "enviado": "2026-11-20"
   },
@@ -940,7 +940,7 @@
     "fechaLimite": "2026-12-15",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 146,
    "enviado": "2026-11-20"
   },
@@ -956,7 +956,7 @@
     "description": "Fiscales peruanas participan en taller internacional de Eurojust y el Consejo de Europa sobre ciber violencia de género - Noticias - Ministerio Público Fiscalía de la Nación - Plataforma del Estado Peruano Saltar a contenido principal Canales Atención Leer aviso completo Cerrar aviso Texto de búsque Detectada automáticamente el 20/11/2026 en gob.pe (MPFN), publicada el 20/11/2026. Revisa las bases en la página oficial antes de aprobarla.",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 147,
    "enviado": "2026-11-20"
   },
@@ -973,7 +973,7 @@
     "area": "Economía",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 148,
    "enviado": "2026-11-20"
   },
@@ -990,7 +990,7 @@
     "area": "Agropecuaria y Ambiente",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 149,
    "enviado": "2026-11-20"
   },
@@ -1007,7 +1007,7 @@
     "area": "Tecnología e Informática",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 150,
    "enviado": "2026-11-20"
   },
@@ -1023,7 +1023,7 @@
     "description": "Madres guía: el voluntariado de Cuna Más que tiende puentes entre la niñez más vulnerable y las cuidadoras que velan por su bienestar - Noticias - Ministerio de Desarrollo e Inclusión Social - Plataforma del Estado Peruano Saltar a contenido principal Ingresa aquí y encuentra el Módulo de Orientació Detectada automáticamente el 20/11/2026 en gob.pe (MIDIS), publicada el 18/11/2026. Revisa las bases en la página oficial antes de aprobarla.",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 151,
    "enviado": "2026-11-20"
   },
