@@ -1969,6 +1969,40 @@
    "estado": "pendiente",
    "mensaje": 244,
    "enviado": "2026-12-04"
+  },
+  "7c2dd5adae95": {
+   "doc": {
+    "name": "Más de 600 estudiantes reciben capacitación para prevenir enfermedades de transmisión alimentaria",
+    "career": "Ciencias Sociales y Humanidades",
+    "region": "Todo el país",
+    "tipo": "curso",
+    "enlaceOficial": "https://www.gob.pe/institucion/sanipes/noticias/1484816-mas-de-600-estudiantes-reciben-capacitacion-para-prevenir-enfermedades-de-transmision-alimentaria",
+    "institucion": "SANIPES",
+    "gratuito": false,
+    "description": "Más de 600 estudiantes reciben capacitación para prevenir enfermedades de transmisión alimentaria - Noticias - Autoridad Nacional de Sanidad e Inocuidad en Pesca y Acuicultura - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado PRODUCE Sanipes No Detectada automáticamente el 05/12/2026 en gob.pe (SANIPES), publicada el 04/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Ciencias Sociales y Humanidades",
+    "costoTexto": "Por confirmar"
+   },
+   "estado": "pendiente",
+   "mensaje": 248,
+   "enviado": "2026-12-05"
+  },
+  "771b32426489": {
+   "doc": {
+    "name": "INDECI expone en conferencia internacional en Japón sobre el uso de nuevas tecnologías para la gestión del riesgo de desastres",
+    "career": "Tecnología e Informática",
+    "region": "Todo el país",
+    "tipo": "webinar",
+    "enlaceOficial": "https://www.gob.pe/institucion/indeci/noticias/1485040-indeci-expone-en-conferencia-internacional-en-japon-sobre-el-uso-de-nuevas-tecnologias-para-la-gestion-del-riesgo-de-desastres",
+    "institucion": "INDECI",
+    "gratuito": false,
+    "description": "INDECI expone en conferencia internacional en Japón sobre el uso de nuevas tecnologías para la gestión del riesgo de desastres - Noticias - Instituto Nacional de Defensa Civil - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MINDEF INDECI Noti Detectada automáticamente el 05/12/2026 en gob.pe (INDECI), publicada el 04/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Tecnología e Informática",
+    "costoTexto": "Por confirmar"
+   },
+   "estado": "pendiente",
+   "mensaje": 249,
+   "enviado": "2026-12-05"
   }
  }
 }
