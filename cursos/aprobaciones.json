@@ -2089,6 +2089,74 @@
    "estado": "pendiente",
    "mensaje": 260,
    "enviado": "2026-12-07"
+  },
+  "35c1fb3bb5a2": {
+   "doc": {
+    "name": "Pronabec ofrece a postulantes de Beca 18 recursos virtuales y gratuitos de preparación para los exámenes de admisión",
+    "career": "Tecnología e Informática",
+    "region": "Todo el país",
+    "tipo": "beca",
+    "enlaceOficial": "https://www.gob.pe/institucion/pronabec/noticias/1485628-pronabec-ofrece-a-postulantes-de-beca-18-recursos-virtuales-y-gratuitos-de-preparacion-para-los-examenes-de-admision",
+    "institucion": "PRONABEC",
+    "gratuito": true,
+    "description": "Pronabec ofrece a postulantes de Beca 18 recursos virtuales y gratuitos de preparación para los exámenes de admisión - Noticias - Programa Nacional de Becas y Crédito Educativo - Plataforma del Estado Peruano Saltar a contenido principal Concursos vigentes por becas y créditos Pronabec Leer aviso co Detectada automáticamente el 08/12/2026 en gob.pe (PRONABEC), publicada el 08/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Tecnología e Informática",
+    "modalidad": "virtual"
+   },
+   "estado": "pendiente",
+   "mensaje": 264,
+   "enviado": "2026-12-08"
+  },
+  "17165f28491f": {
+   "doc": {
+    "name": "I Edición \"Formación de Empadronadores para el Recojo de Información de Hogares\"",
+    "career": "Todas las carreras",
+    "region": "Todo el país",
+    "tipo": "curso",
+    "enlaceOficial": "https://www.gob.pe/institucion/ofis/campa%C3%B1as/147522-i-edicion-formacion-de-empadronadores-para-el-recojo-de-informacion-de-hogares",
+    "institucion": "OFIS",
+    "gratuito": false,
+    "description": "I Edición &quot;Formación de Empadronadores para el Recojo de Información de Hogares&quot; - Campañas - Organismo de Focalización e Información Social - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MIDIS OFIS Campañas y eventos I Edición \"Fo Detectada automáticamente el 08/12/2026 en gob.pe (OFIS), publicada el 07/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "costoTexto": "Por confirmar",
+    "fechaLimite": "2026-12-10",
+    "modalidad": "virtual"
+   },
+   "estado": "pendiente",
+   "mensaje": 265,
+   "enviado": "2026-12-08"
+  },
+  "f9cccf4e3182": {
+   "doc": {
+    "name": "IMARPE e IFOP participan en Taller de modelo conceptual del ciclo biológico-pesquero del stock de anchoveta sur Perú - norte Chile",
+    "career": "Ciencias Básicas",
+    "region": "Todo el país",
+    "tipo": "taller",
+    "enlaceOficial": "https://www.gob.pe/institucion/imarpe/noticias/1485605-imarpe-e-ifop-participan-en-taller-de-modelo-conceptual-del-ciclo-biologico-pesquero-del-stock-de-anchoveta-sur-peru-norte-chile",
+    "institucion": "IMARPE",
+    "gratuito": false,
+    "description": "IMARPE e IFOP participan en Taller de modelo conceptual del ciclo biológico-pesquero del stock de anchoveta sur Perú - norte Chile - Noticias - Instituto del Mar del Perú - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado PRODUCE IMARPE Noticias Detectada automáticamente el 08/12/2026 en gob.pe (IMARPE), publicada el 07/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Ciencias Básicas",
+    "costoTexto": "Por confirmar"
+   },
+   "estado": "pendiente",
+   "mensaje": 266,
+   "enviado": "2026-12-08"
+  },
+  "916f055825fe": {
+   "doc": {
+    "name": "UNSCH acredita y entrega credenciales a voluntarios universitarios",
+    "career": "Todas las carreras",
+    "region": "Todo el país",
+    "tipo": "voluntariado",
+    "enlaceOficial": "https://www.gob.pe/institucion/unsch/noticias/1485589-unsch-acredita-y-entrega-credenciales-a-voluntarios-universitarios",
+    "institucion": "UNSCH",
+    "gratuito": false,
+    "description": "UNSCH acredita y entrega credenciales a voluntarios universitarios - Noticias - Universidad Nacional San Cristóbal de Huamanga - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MINEDU UNSCH Noticias UNSCH acredita y entrega credenciales a volun Detectada automáticamente el 08/12/2026 en gob.pe (UNSCH), publicada el 07/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "costoTexto": "Por confirmar"
+   },
+   "estado": "pendiente",
+   "mensaje": 267,
+   "enviado": "2026-12-08"
   }
  }
 }
