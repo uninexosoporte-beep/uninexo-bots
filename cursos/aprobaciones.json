@@ -1241,7 +1241,7 @@
     "area": "Arquitectura y Construcción",
     "modalidad": "hibrido"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 174,
    "enviado": "2026-11-24"
   },
@@ -1258,7 +1258,7 @@
     "area": "Empleabilidad y Desarrollo Personal",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 175,
    "enviado": "2026-11-24"
   },
@@ -1275,7 +1275,7 @@
     "area": "Administración y Negocios",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 176,
    "enviado": "2026-11-24"
   },
