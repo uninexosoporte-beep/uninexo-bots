@@ -1310,7 +1310,7 @@
     "costoTexto": "Por confirmar",
     "modalidad": "presencial"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 184,
    "enviado": "2026-11-26"
   },
@@ -1327,7 +1327,7 @@
     "area": "Arquitectura y Construcción",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 185,
    "enviado": "2026-11-26"
   },
@@ -1344,7 +1344,7 @@
     "area": "Tecnología e Informática",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 186,
    "enviado": "2026-11-26"
   },
@@ -1361,7 +1361,7 @@
     "area": "Economía",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 187,
    "enviado": "2026-11-26"
   },
