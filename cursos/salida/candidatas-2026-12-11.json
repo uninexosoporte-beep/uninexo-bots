@@ -1,0 +1,49 @@
+[
+  {
+    "name": "INGEMMET ofrece 80 becas integrales para jóvenes universitarios en geología y minería",
+    "career": "Ingeniería",
+    "region": "Todo el país",
+    "tipo": "beca",
+    "enlaceOficial": "https://www.gob.pe/institucion/ingemmet/noticias/1486625-ingemmet-ofrece-80-becas-integrales-para-jovenes-universitarios-en-geologia-y-mineria",
+    "institucion": "INGEMMET",
+    "gratuito": true,
+    "description": "INGEMMET ofrece 80 becas integrales para jóvenes universitarios en geología y minería - Noticias - Instituto Geológico, Minero y Metalúrgico - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MINEM INGEMMET Noticias INGEMMET ofrece 80 becas inte Detectada automáticamente el 11/12/2026 en gob.pe (INGEMMET), publicada el 11/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Ingeniería",
+    "fechaLimite": "2026-12-17",
+    "modalidad": "virtual"
+  },
+  {
+    "name": "Cusco: PAE concluyen jornadas de capacitación en EduCunas de los distritos de Santiago y San Sebastián",
+    "career": "Tecnología e Informática",
+    "region": "Cusco",
+    "tipo": "curso",
+    "enlaceOficial": "https://www.gob.pe/institucion/pae/noticias/1487096-cusco-pae-concluyen-jornadas-de-capacitacion-en-educunas-de-los-distritos-de-santiago-y-san-sebastian",
+    "institucion": "PAE",
+    "gratuito": true,
+    "description": "Cusco: PAE concluyen jornadas de capacitación en EduCunas de los distritos de Santiago y San Sebastián - Noticias - Programa de Alimentación Escolar - PAE - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MIDIS PAE Noticias Cusco: PAE concluyen Detectada automáticamente el 11/12/2026 en gob.pe (PAE), publicada el 11/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Tecnología e Informática"
+  },
+  {
+    "name": "AGN y UNABAP suscriben convenio para fortalecer la formación archivística y la preservación del patrimonio documental",
+    "career": "Ciencias Sociales y Humanidades",
+    "region": "Todo el país",
+    "tipo": "curso",
+    "enlaceOficial": "https://www.gob.pe/institucion/agn/noticias/1487163-agn-y-unabap-suscriben-convenio-para-fortalecer-la-formacion-archivistica-y-la-preservacion-del-patrimonio-documental",
+    "institucion": "AGN",
+    "gratuito": false,
+    "description": "AGN y UNABAP suscriben convenio para fortalecer la formación archivística y la preservación del patrimonio documental - Noticias - Archivo General de la Nación - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado Cultura AGN Noticias AGN y UNABAP Detectada automáticamente el 11/12/2026 en gob.pe (AGN), publicada el 11/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Ciencias Sociales y Humanidades",
+    "costoTexto": "Por confirmar"
+  },
+  {
+    "name": "SENAMHI inspecciona radar meteorológico y desarrolla taller “La Ruta de El Niño” en Ica para fortalecer la prevención frente a las lluvias",
+    "career": "Todas las carreras",
+    "region": "Todo el país",
+    "tipo": "taller",
+    "enlaceOficial": "https://www.gob.pe/institucion/senamhi/noticias/1486708-senamhi-inspecciona-radar-meteorologico-y-desarrolla-taller-la-ruta-de-el-nino-en-ica-para-fortalecer-la-prevencion-frente-a-las-lluvias",
+    "institucion": "SENAMHI",
+    "gratuito": false,
+    "description": "SENAMHI inspecciona radar meteorológico y desarrolla taller “La Ruta de El Niño” en Ica para fortalecer la prevención frente a las lluvias - Noticias - Servicio Nacional de Meteorología e Hidrología del Perú - Plataforma del Estado Peruano Saltar a contenido principal Infórmate sobre el Fenómeno El Detectada automáticamente el 11/12/2026 en gob.pe (SENAMHI), publicada el 11/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "costoTexto": "S/ 70"
+  }
+]
