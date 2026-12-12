@@ -1378,7 +1378,7 @@
     "costoTexto": "Por confirmar",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 191,
    "enviado": "2026-11-27"
   },
@@ -1395,7 +1395,7 @@
     "area": "Contabilidad y Finanzas",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 192,
    "enviado": "2026-11-27"
   },
@@ -1412,7 +1412,7 @@
     "area": "Derecho y Ciencias Políticas",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 193,
    "enviado": "2026-11-27"
   },
@@ -1428,7 +1428,7 @@
     "description": "Promueven el uso responsable del agua potable mediante jornadas de capacitación. - Noticias - Empresa Municipal de Saneamiento Básico de Puno S.A. - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MPP EMSAPUNO S.A Noticias Promueven el uso resp Detectada automáticamente el 27/11/2026 en gob.pe (EMSAPUNO), publicada el 26/11/2026. Revisa las bases en la página oficial antes de aprobarla.",
     "area": "Arquitectura y Construcción"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 194,
    "enviado": "2026-11-27"
   },
@@ -1445,7 +1445,7 @@
     "area": "Administración y Negocios",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 195,
    "enviado": "2026-11-27"
   },
@@ -1462,7 +1462,7 @@
     "area": "Ingeniería",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 196,
    "enviado": "2026-11-27"
   },
@@ -1479,7 +1479,7 @@
     "area": "Derecho y Ciencias Políticas",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 197,
    "enviado": "2026-11-27"
   },
