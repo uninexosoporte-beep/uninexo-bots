@@ -17,8 +17,8 @@
    "avisado": false
   },
   "https://www.sunedu.gob.pe/lista-de-universidades-licenciadas/": {
-   "fallos": 1,
-   "avisado": false
+   "fallos": 2,
+   "avisado": true
   },
   "https://ponteencarrera.minedu.gob.pe/": {
    "fallos": 0,
@@ -29,12 +29,12 @@
    "avisado": false
   },
   "https://www.uni.edu.pe": {
-   "fallos": 7,
+   "fallos": 8,
    "avisado": true
   },
   "https://www.lamolina.edu.pe": {
-   "fallos": 7,
-   "avisado": true
+   "fallos": 0,
+   "avisado": false
   },
   "https://www.unfv.edu.pe": {
    "fallos": 0,
@@ -81,7 +81,7 @@
    "avisado": false
   },
   "https://www.up.edu.pe": {
-   "fallos": 7,
+   "fallos": 8,
    "avisado": true
   },
   "https://cayetano.edu.pe": {
@@ -93,11 +93,11 @@
    "avisado": false
   },
   "https://www.usil.edu.pe": {
-   "fallos": 7,
+   "fallos": 8,
    "avisado": true
   },
   "https://www.usmp.edu.pe": {
-   "fallos": 7,
+   "fallos": 8,
    "avisado": true
   },
   "https://www.utp.edu.pe": {
@@ -110,6 +110,6 @@
   }
  },
  "offset": 0,
- "ultima_semanal": "2026-12-07",
+ "ultima_semanal": "2026-12-15",
  "aviso_error": null
 }
