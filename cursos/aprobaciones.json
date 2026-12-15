@@ -2324,6 +2324,58 @@
    "estado": "pendiente",
    "mensaje": 288,
    "enviado": "2026-12-13"
+  },
+  "a9a987e2ad25": {
+   "doc": {
+    "name": "II Edición Formación de Empadronadores para el Recojo de Información de Hogares",
+    "career": "Todas las carreras",
+    "region": "Todo el país",
+    "tipo": "curso",
+    "enlaceOficial": "https://www.gob.pe/institucion/ofis/campa%C3%B1as/147591-ii-edicion-formacion-de-empadronadores-para-el-recojo-de-informacion-de-hogares",
+    "institucion": "OFIS",
+    "gratuito": false,
+    "description": "II Edición Formación de Empadronadores para el Recojo de Información de Hogares - Campañas - Organismo de Focalización e Información Social - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MIDIS OFIS Campañas y eventos II Edición Formación de Detectada automáticamente el 14/12/2026 en gob.pe (OFIS), publicada el 13/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "costoTexto": "Por confirmar",
+    "fechaLimite": "2026-12-17",
+    "modalidad": "virtual"
+   },
+   "estado": "pendiente",
+   "mensaje": 292,
+   "enviado": "2026-12-14"
+  },
+  "0d8791f13e24": {
+   "doc": {
+    "name": "Ipeba presenta avances y desafíos para ampliar la acreditación y certificación de competencias",
+    "career": "Todas las carreras",
+    "region": "Todo el país",
+    "tipo": "certificacion",
+    "enlaceOficial": "https://www.gob.pe/institucion/sineace/noticias/1488063-ipeba-presenta-avances-y-desafios-para-ampliar-la-acreditacion-y-certificacion-de-competencias",
+    "institucion": "SINEACE",
+    "gratuito": false,
+    "description": "Ipeba presenta avances y desafíos para ampliar la acreditación y certificación de competencias - Noticias - Sistema Nacional de Evaluación, Acreditación y Certificación de la Calidad Educativa - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado M Detectada automáticamente el 14/12/2026 en gob.pe (SINEACE), publicada el 14/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "costoTexto": "Por confirmar",
+    "modalidad": "hibrido"
+   },
+   "estado": "pendiente",
+   "mensaje": 293,
+   "enviado": "2026-12-14"
+  },
+  "a482e5c2bbdc": {
+   "doc": {
+    "name": "Navidad solidaria: voluntarios de WTW Perú llevan regalos y sonrisas al CAR San Antonio del Inabif",
+    "career": "Tecnología e Informática",
+    "region": "Todo el país",
+    "tipo": "voluntariado",
+    "enlaceOficial": "https://www.gob.pe/institucion/inabif/noticias/1488045-navidad-solidaria-voluntarios-de-wtw-peru-llevan-regalos-y-sonrisas-al-car-san-antonio-del-inabif",
+    "institucion": "INABIF",
+    "gratuito": false,
+    "description": "Navidad solidaria: voluntarios de WTW Perú llevan regalos y sonrisas al CAR San Antonio del Inabif - Noticias - Programa Integral Nacional para el Bienestar Familiar - INABIF - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MIMP INABIF Noticia Detectada automáticamente el 14/12/2026 en gob.pe (INABIF), publicada el 14/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Tecnología e Informática",
+    "costoTexto": "Por confirmar"
+   },
+   "estado": "pendiente",
+   "mensaje": 294,
+   "enviado": "2026-12-14"
   }
  }
 }
