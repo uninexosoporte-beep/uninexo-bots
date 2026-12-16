@@ -2496,6 +2496,40 @@
    "estado": "pendiente",
    "mensaje": 304,
    "enviado": "2026-12-15"
+  },
+  "4199b1660e22": {
+   "doc": {
+    "name": "UNA Puno y PRONABEC acuerdan reforzar becas para estudiantes puneños",
+    "career": "Todas las carreras",
+    "region": "Puno",
+    "tipo": "beca",
+    "enlaceOficial": "https://www.gob.pe/institucion/unap/noticias/1488718-una-puno-y-pronabec-acuerdan-reforzar-becas-para-estudiantes-punenos",
+    "institucion": "UNAP",
+    "gratuito": false,
+    "description": "UNA Puno y PRONABEC acuerdan reforzar becas para estudiantes puneños - Noticias - Universidad Nacional del Altiplano - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MINEDU UNAP Noticias UNA Puno y PRONABEC acuerdan reforzar becas para estudia Detectada automáticamente el 16/12/2026 en gob.pe (UNAP), publicada el 15/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "costoTexto": "Por confirmar"
+   },
+   "estado": "pendiente",
+   "mensaje": 308,
+   "enviado": "2026-12-16"
+  },
+  "228f39a1d0f6": {
+   "doc": {
+    "name": "Cancillería coorganiza capacitación virtual “Amazonas inclusivo: migración, empleabilidad y trabajo digno”",
+    "career": "Empleabilidad y Desarrollo Personal",
+    "region": "Amazonas",
+    "tipo": "curso",
+    "enlaceOficial": "https://www.gob.pe/institucion/rree/noticias/1489047-cancilleria-coorganiza-capacitacion-virtual-amazonas-inclusivo-migracion-empleabilidad-y-trabajo-digno",
+    "institucion": "Cancillería",
+    "gratuito": false,
+    "description": "Cancillería coorganiza capacitación virtual “Amazonas inclusivo: migración, empleabilidad y trabajo digno” - Noticias - Ministerio de Relaciones Exteriores - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado RREE Noticias Cancillería coorganiza c Detectada automáticamente el 16/12/2026 en gob.pe (Cancillería), publicada el 16/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Empleabilidad y Desarrollo Personal",
+    "costoTexto": "Por confirmar",
+    "modalidad": "virtual"
+   },
+   "estado": "pendiente",
+   "mensaje": 309,
+   "enviado": "2026-12-16"
   }
  }
 }
