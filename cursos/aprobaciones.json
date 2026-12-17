@@ -2530,6 +2530,57 @@
    "estado": "pendiente",
    "mensaje": 309,
    "enviado": "2026-12-16"
+  },
+  "9e8f40226749": {
+   "doc": {
+    "name": "Universitarios de San Martín logran becas y el primer puesto en iniciativas nacionales de la Sunass",
+    "career": "Arquitectura y Construcción",
+    "region": "San Martín",
+    "tipo": "beca",
+    "enlaceOficial": "https://www.gob.pe/institucion/sunass/noticias/1489195-universitarios-de-san-martin-logran-becas-y-el-primer-puesto-en-iniciativas-nacionales-de-la-sunass",
+    "institucion": "SUNASS",
+    "gratuito": true,
+    "description": "Universitarios de San Martín logran becas y el primer puesto en iniciativas nacionales de la Sunass - Noticias - Superintendencia Nacional de Servicios de Saneamiento - Plataforma del Estado Peruano Saltar a contenido principal Puntos provisionales de abastecimiento fijo ante emergencias (Lima Metro Detectada automáticamente el 17/12/2026 en gob.pe (SUNASS), publicada el 16/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Arquitectura y Construcción",
+    "modalidad": "virtual"
+   },
+   "estado": "pendiente",
+   "mensaje": 313,
+   "enviado": "2026-12-17"
+  },
+  "007e25a42bd6": {
+   "doc": {
+    "name": "Consulado General del Perú en Ginebra organiza el taller «Emprender con éxito en Suiza» para la comunidad peruana",
+    "career": "Empleabilidad y Desarrollo Personal",
+    "region": "Todo el país",
+    "tipo": "taller",
+    "enlaceOficial": "https://www.gob.pe/institucion/rree/noticias/1489301-consulado-general-del-peru-en-ginebra-organiza-el-taller-emprender-con-exito-en-suiza-para-la-comunidad-peruana",
+    "institucion": "Cancillería",
+    "gratuito": false,
+    "description": "Consulado General del Perú en Ginebra organiza el taller «Emprender con éxito en Suiza» para la comunidad peruana - Noticias - Ministerio de Relaciones Exteriores - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado RREE Noticias Consulado General Detectada automáticamente el 17/12/2026 en gob.pe (Cancillería), publicada el 16/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Empleabilidad y Desarrollo Personal",
+    "costoTexto": "Por confirmar"
+   },
+   "estado": "pendiente",
+   "mensaje": 314,
+   "enviado": "2026-12-17"
+  },
+  "1c037067b4f5": {
+   "doc": {
+    "name": "Madre de Dios: PAE se prepara ante posibles inundaciones con taller de evaluación de daños en Pueblo Viejo",
+    "career": "Tecnología e Informática",
+    "region": "Madre de Dios",
+    "tipo": "taller",
+    "enlaceOficial": "https://www.gob.pe/institucion/pae/noticias/1489271-madre-de-dios-pae-se-prepara-ante-posibles-inundaciones-con-taller-de-evaluacion-de-danos-en-pueblo-viejo",
+    "institucion": "PAE",
+    "gratuito": false,
+    "description": "Madre de Dios: PAE se prepara ante posibles inundaciones con taller de evaluación de daños en Pueblo Viejo - Noticias - Programa de Alimentación Escolar - PAE - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MIDIS PAE Noticias Madre de Dios: P Detectada automáticamente el 17/12/2026 en gob.pe (PAE), publicada el 16/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Tecnología e Informática",
+    "costoTexto": "Por confirmar"
+   },
+   "estado": "pendiente",
+   "mensaje": 315,
+   "enviado": "2026-12-17"
   }
  }
 }
