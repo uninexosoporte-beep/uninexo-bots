@@ -2581,6 +2581,57 @@
    "estado": "pendiente",
    "mensaje": 315,
    "enviado": "2026-12-17"
+  },
+  "50a28a7c719b": {
+   "doc": {
+    "name": "Hungría ofrece a peruanos becas de pregrado, maestría o doctorado",
+    "career": "Tecnología e Informática",
+    "region": "Todo el país",
+    "tipo": "beca",
+    "enlaceOficial": "https://www.gob.pe/institucion/pronabec/noticias/1489507-hungria-ofrece-a-peruanos-becas-de-pregrado-maestria-o-doctorado",
+    "institucion": "PRONABEC",
+    "gratuito": true,
+    "description": "Hungría ofrece a peruanos becas de pregrado, maestría o doctorado - Noticias - Programa Nacional de Becas y Crédito Educativo - Plataforma del Estado Peruano Saltar a contenido principal Concursos vigentes por becas y créditos Pronabec Leer aviso completo Cerrar aviso Texto de búsqueda en gob.pe Ini Detectada automáticamente el 18/12/2026 en gob.pe (PRONABEC), publicada el 17/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Tecnología e Informática",
+    "fechaLimite": "2027-01-15",
+    "modalidad": "virtual"
+   },
+   "estado": "pendiente",
+   "mensaje": 319,
+   "enviado": "2026-12-18"
+  },
+  "26c6e4d44ffa": {
+   "doc": {
+    "name": "Siete universitarios de Huancayo ganan becas para especializarse en la mejora del servicio de agua potable",
+    "career": "Arquitectura y Construcción",
+    "region": "Todo el país",
+    "tipo": "beca",
+    "enlaceOficial": "https://www.gob.pe/institucion/sunass/noticias/1489487-siete-universitarios-de-huancayo-ganan-becas-para-especializarse-en-la-mejora-del-servicio-de-agua-potable",
+    "institucion": "SUNASS",
+    "gratuito": true,
+    "description": "Siete universitarios de Huancayo ganan becas para especializarse en la mejora del servicio de agua potable - Noticias - Superintendencia Nacional de Servicios de Saneamiento - Plataforma del Estado Peruano Saltar a contenido principal Puntos provisionales de abastecimiento fijo ante emergencias (Lim Detectada automáticamente el 18/12/2026 en gob.pe (SUNASS), publicada el 17/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Arquitectura y Construcción",
+    "modalidad": "virtual"
+   },
+   "estado": "pendiente",
+   "mensaje": 320,
+   "enviado": "2026-12-18"
+  },
+  "e5ceefd3eae7": {
+   "doc": {
+    "name": "Embajada del Perú en Japón organiza nueva edición del taller “Pisco is Peru” para bares y restaurantes de Tokio",
+    "career": "Todas las carreras",
+    "region": "Todo el país",
+    "tipo": "taller",
+    "enlaceOficial": "https://www.gob.pe/institucion/rree/noticias/1489646-embajada-del-peru-en-japon-organiza-nueva-edicion-del-taller-pisco-is-peru-para-bares-y-restaurantes-de-tokio",
+    "institucion": "Cancillería",
+    "gratuito": false,
+    "description": "Embajada del Perú en Japón organiza nueva edición del taller “Pisco is Peru” para bares y restaurantes de Tokio - Noticias - Ministerio de Relaciones Exteriores - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado RREE Noticias Embajada del Perú e Detectada automáticamente el 18/12/2026 en gob.pe (Cancillería), publicada el 17/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "costoTexto": "Por confirmar"
+   },
+   "estado": "pendiente",
+   "mensaje": 321,
+   "enviado": "2026-12-18"
   }
  }
 }
