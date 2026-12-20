@@ -1983,7 +1983,7 @@
     "area": "Ciencias Sociales y Humanidades",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 248,
    "enviado": "2026-12-05"
   },
@@ -2000,7 +2000,7 @@
     "area": "Tecnología e Informática",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 249,
    "enviado": "2026-12-05"
   },
