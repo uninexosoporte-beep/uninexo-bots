@@ -2732,6 +2732,23 @@
    "estado": "pendiente",
    "mensaje": 330,
    "enviado": "2026-12-19"
+  },
+  "fb0cdcdd3dd3": {
+   "doc": {
+    "name": "Fiscalía de Prevención del Delito de Huamanga interviene taller mecánico y halla vehículo menor con placa presuntamente falsa",
+    "career": "Ingeniería",
+    "region": "Todo el país",
+    "tipo": "taller",
+    "enlaceOficial": "https://www.gob.pe/institucion/mpfn/noticias/1490331-fiscalia-de-prevencion-del-delito-de-huamanga-interviene-taller-mecanico-y-halla-vehiculo-menor-con-placa-presuntamente-falsa",
+    "institucion": "MPFN",
+    "gratuito": false,
+    "description": "Fiscalía de Prevención del Delito de Huamanga interviene taller mecánico y halla vehículo menor con placa presuntamente falsa - Noticias - Ministerio Público Fiscalía de la Nación - Plataforma del Estado Peruano Saltar a contenido principal Canales Atención Leer aviso completo Cerrar aviso Texto de Detectada automáticamente el 20/12/2026 en gob.pe (MPFN), publicada el 19/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Ingeniería",
+    "costoTexto": "Por confirmar"
+   },
+   "estado": "pendiente",
+   "mensaje": 334,
+   "enviado": "2026-12-20"
   }
  }
 }
