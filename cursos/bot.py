@@ -285,9 +285,10 @@ def correr(args):
         if ruta_pdf:
             tg.enviar_archivo(ruta_pdf, f'📚 Informe de cursos y oportunidades · {hoy.strftime("%d/%m/%Y")}')
         if con_botones and elegidos:
-            # Cada curso con ✅ Publicar / ❌ Descartar (aprobaciones.py); lo aprobado se publica solo en uninexo.link
-            tg.enviar(f'👇 <b>{len(elegidos)} cursos para revisar</b>. Toca ✅ para publicarlo en uninexo.link o ❌ para descartarlo.')
-            aprobaciones.enviar_para_aprobar(tg, [seleccion.documento(c, hoy) for c in elegidos], hoy, AQUI)
+            # Cada curso con ✅ Publicar / ❌ Descartar (aprobaciones.py); los completos se publican solos al día siguiente
+            tg.enviar(f'👇 <b>{len(elegidos)} cursos para revisar</b>. Los que tienen fecha y enlace de inscripción se publican solos mañana, salvo que toques ❌. Los demás esperan tu ✅.')
+            solas = {c['enlaceOficial'] for c in elegidos if seleccion.se_publica_solo(c)} if cfg['aprobacion_telegram'].get('publicar_completas') else set()
+            aprobaciones.enviar_para_aprobar(tg, [seleccion.documento(c, hoy) for c in elegidos], hoy, AQUI, solas)
         elif ruta_json:
             tg.enviar_archivo(ruta_json, f'📎 {len(elegidos)} candidatas para importar con el botón «Importar del bot» de la sección Cursos (van a la cola de revisión).')
     except telegram.ErrorTelegram as e:

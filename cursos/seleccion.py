@@ -37,6 +37,7 @@ def candidato_desde(item, hoy, leer_pagina=True):
         'fechaLimite': None,
         'modalidad': None,
         'descripcion': '',
+        'inscripcion': False,
     }
     if leer_pagina:
         extra = clasificar.leer_pagina(item['url'], hoy)
@@ -47,9 +48,15 @@ def candidato_desde(item, hoy, leer_pagina=True):
         c['costo'] = extra.get('costo')
         c['fechaLimite'] = extra.get('fechaLimite')
         c['modalidad'] = extra.get('modalidad')
+        c['inscripcion'] = bool(extra.get('inscripcion'))
         if c['area'] == AREA_TODAS and c['descripcion']:
             c['area'] = clasificar.area_de(c['descripcion'])
     return c
+
+
+def se_publica_solo(c):
+    """Completa y comprobable: institución de gob.pe, fecha límite y dónde inscribirse. Lo demás espera tu ✅."""
+    return bool(c['slug'] and c['fechaLimite'] and c.get('inscripcion'))
 
 
 def clave_titulo(c):

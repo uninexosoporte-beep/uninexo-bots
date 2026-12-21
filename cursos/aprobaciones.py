@@ -1,6 +1,7 @@
 """Aprobación de cursos con un toque en Telegram (20/10/2026).
 
 1. Cada mañana el bot manda CADA curso candidato como un mensaje con dos botones: ✅ Publicar / ❌ Descartar.
+   Los que traen fecha límite y enlace de inscripción se publican solos al día siguiente, salvo que toques ❌ (config: publicar_completas).
 2. Cada 30 minutos (tarea «UniNexo Cursos Aprobaciones», o al empezar la corrida diaria) se leen los toques:
    · solo valen los que vienen del chat del dueño (TELEGRAM_CHAT_ID); los demás se ignoran;
    · ✅ → se publica en Cursos de uninexo.link con el publicador del proyecto (D:\\uninexo\\scripts\\publicar-cursos-bot.ts), que vuelve a
@@ -82,16 +83,18 @@ def texto_curso(doc):
     return '\n'.join(partes)
 
 
-def enviar_para_aprobar(tg, docs, hoy, aqui):
-    """Manda cada curso nuevo con sus botones. Devuelve cuántos mandó."""
+def enviar_para_aprobar(tg, docs, hoy, aqui, solas=frozenset()):
+    """Manda cada curso nuevo con sus botones. `solas` = enlaces que se publican solos al día siguiente. Devuelve cuántos mandó."""
     datos = cargar(aqui)
     enviados = 0
     for doc in docs:
         clave = clave_de(doc.get('enlaceOficial'))
         if clave in datos['cursos']:
             continue  # ya se mandó (aprobado, descartado o pendiente): no se repite
-        mid = tg.enviar_con_botones(texto_curso(doc), [[('✅ Publicar', f'pub:{clave}'), ('❌ Descartar', f'des:{clave}')]])
-        datos['cursos'][clave] = {'doc': doc, 'estado': 'pendiente', 'mensaje': mid, 'enviado': hoy.isoformat()}
+        sola = doc.get('enlaceOficial') in solas
+        aviso = '\n\n🤖 <b>Se publica solo mañana</b>, salvo que toques ❌.' if sola else ''
+        mid = tg.enviar_con_botones(texto_curso(doc) + aviso, [[('✅ Publicar', f'pub:{clave}'), ('❌ Descartar', f'des:{clave}')]])
+        datos['cursos'][clave] = {'doc': doc, 'estado': 'pendiente', 'mensaje': mid, 'enviado': hoy.isoformat(), **({'sola': True} if sola else {})}
         enviados += 1
         guardar(aqui, datos)  # se guarda de a uno: si Telegram falla a la mitad, no se pierde lo ya enviado
     return enviados
@@ -135,6 +138,17 @@ def leer_toques(tg, datos):
             continue
         _cerrar_mensaje(tg, info, info['estado'])
     return aprobados, descartados
+
+
+def aprobar_solas(tg, datos, hoy):
+    """Los cursos completos que nadie descartó en un día quedan aprobados (si todavía no cerraron)."""
+    n = 0
+    for info in datos['cursos'].values():
+        if info['estado'] == 'pendiente' and info.get('sola') and info['enviado'] < hoy.isoformat() <= info['doc'].get('fechaLimite', ''):
+            info['estado'] = 'aprobada'
+            _cerrar_mensaje(tg, info, 'aprobada')
+            n += 1
+    return n
 
 
 def vencer(tg, datos, hoy, dias):
@@ -230,6 +244,7 @@ def revisar(tg, cfg, hoy, aqui, ejecutar=subprocess.run):
     try:
         datos = cargar(aqui)
         aprobados, descartados = leer_toques(tg, datos)
+        solas = aprobar_solas(tg, datos, hoy)  # después de leer los toques: un ❌ siempre gana
         vencidos = vencer(tg, datos, hoy, int(ap.get('dias_vigencia', 14)))
         guardar(aqui, datos)
         publicados, error = publicar_aprobados(tg, datos, cfg, ejecutar)
@@ -240,7 +255,7 @@ def revisar(tg, cfg, hoy, aqui, ejecutar=subprocess.run):
                 tg.enviar(f'⚠️ <b>No pude publicar los cursos aprobados</b>: {telegram.esc(error)}\nLo vuelvo a intentar cada 30 minutos.')
                 datos['aviso_error'] = hoy.isoformat()
                 guardar(aqui, datos)
-        return f'toques: {aprobados} ✅, {descartados} ❌ · vencidos: {vencidos} · publicados: {publicados}' + (f' · error: {error}' if error else '')
+        return f'toques: {aprobados} ✅, {descartados} ❌ · solas: {solas} · vencidos: {vencidos} · publicados: {publicados}' + (f' · error: {error}' if error else '')
     finally:
         soltar_candado(aqui)
 

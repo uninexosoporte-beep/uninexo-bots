@@ -1,3 +1,5 @@
+# SERVIR no responde a los servidores de GitHub (desde el 20/10/2026): las plazas y prácticas las lee la PC
+# (tarea de Windows «UniNexo Bot Empleos»). Aquí solo se revisan los anuncios de gob.pe y las páginas vigiladas.
 name: Bot de Empleos del Estado
 on:
   schedule:
@@ -14,5 +16,5 @@ permissions:
 jobs:
   correr:
     uses: ./.github/workflows/_correr-bot.yml
-    with: { carpeta: empleos, minutos: 90, argumentos: "${{ inputs.forzar && '--forzar' || '' }}" }
+    with: { carpeta: empleos, minutos: 90, argumentos: "--sin-servir --sin-practicas ${{ inputs.forzar && '--forzar' || '' }}" }
     secrets: inherit

@@ -114,6 +114,19 @@ def mostrar_reglas(cfg):
         print('  -', nombre)
 
 
+def avisar_sin_servir(alm, tg, hoy):
+    """SERVIR no responde: no se da el día por hecho (la próxima vuelta reintenta). Tras 2 días sin leerlo, avisa una vez al día."""
+    ultima = alm.meta('ultima_corrida', '')
+    log(f'SERVIR no responde. Se reintenta en la próxima vuelta (última corrida buena: {ultima or "ninguna"}).')
+    if not tg or ultima > (hoy - timedelta(days=2)).isoformat() or alm.meta('aviso_sin_servir') == hoy.isoformat():
+        return
+    try:
+        tg.enviar(f'⚠️ <b>Empleos del Estado</b>: no puedo leer SERVIR desde el {ultima or "inicio"}. Sigo intentando cada hora.')
+        alm.poner_meta('aviso_sin_servir', hoy.isoformat())
+    except telegram.ErrorTelegram as e:
+        log(f'ERROR de Telegram: {e}')
+
+
 def correr(args):
     cfg = leer_json('config.json')
     fuentes = leer_json('fuentes.json')
@@ -137,6 +150,11 @@ def correr(args):
     inicio = time.time()
     primera = (alm.es_primera_vez() or args.baseline) and not args.ver_formato
     tg = None if args.simular else telegram.Telegram(env.get('TELEGRAM_BOT_TOKEN'), env.get('TELEGRAM_CHAT_ID'))
+
+    if not (args.sin_servir and args.sin_practicas) and not servir.disponible():
+        avisar_sin_servir(alm, tg, hoy)
+        alm.cerrar()
+        return 1
 
     errores, por_marcar = [], []
     try:

@@ -7,6 +7,7 @@ Todo se deduce de palabras del título y de la propia página (si se deja leer).
 import html
 import re
 import unicodedata
+from urllib.parse import urlsplit
 from datetime import date, timedelta
 
 import gobpe
@@ -45,6 +46,19 @@ NOTICIA = re.compile(
     r'\b(realiz(a|o|aron|amos)|culmin|participaron|particip[oó]\b|fortalec(e|en|io|imos)\b|impuls(a|an|o)\b|obtien|obtuvo|conquist|accedieron|'
     r'fueron|inici[oó]\b|lider[oó]|abordan|coordina|brind(a|an|o)\b|recomienda|reunir[aá]|ganaron|logr[oó]|permite|aprende(n)? a\b|aprenden\b|aprender[aá]n|'
     r'capacit(o|aron)\b|se capacitan|clausur|entreg[oó]|celebr|destac)', re.I)
+# El título debe OFRECER algo a lo que se pueda postular (21/12/2026: de 162 avisos solo ~30 lo hacían; el resto eran noticias).
+# Dos formas: es el nombre del curso («Curso virtual: …», «II Edición Formación de…») o lo dice con un verbo («ofrece 50 becas», «abre inscripciones»).
+OFERTA = re.compile(
+    r'^\W*((x{0,2}(ix|iv|v?i{0,3})|\d{1,2}(er|ra|da|do|ta|to|va|vo)?)\s+)?((edicion|convocatoria)\W+(de(l)?\s+)?)?'
+    r'(mooc|cursos?|diplomados?|webinar|seminario web|charla virtual|taller|capacitacion|formacion|especializacion|certificacion internacional|pasantias?|voluntariado 20|'
+    r'becas?|beca 18|programa de (extension|especializacion|becas|voluntariado|formacion|capacitacion)|concurso|olimpiada|hackat[ho]n|premio)\b|'
+    r'\b(ofrec(e|en|era|eran)|otorgan?(ra|ran)? .*becas|convocan?|inscribete|postula|registrate|participa en (el|la|los|nuestr)|abren? (las |sus )?(inscripciones|convocatoria|postulaci)|'
+    r'inscripciones (abiertas|para)|(re)?lanzan? .*(convocatoria|becas?|cursos?|diplomado|programa|plataforma virtual de capacitacion)|organizan? .{0,40}\b(curso|diplomado|webinar)|curso .*\borganizan?\b|'
+    r'pone a disposicion .*(becas|cursos)|podran estudiar|aprende \w+:|cursos? (virtual(es)? )?gratuitos?)\b', re.I)
+# …y no contar algo ajeno al estudiante aunque tenga una de esas palabras («Taller de articulación», «Embajada… organiza taller»)
+AJENO = re.compile(
+    r'^(la |el )?(embajada|consulado|fiscalia)\b|\b(participan? en( el)? taller|taller mecanico|taller de articulacion|reune a|recib(e|en|io)\b|suscriben?|articulan?\b|'
+    r'postulantes|se inscribieron|menu estudiantil|comunidad peruana)', re.I)
 # Para quién es: si el título ya dice que es para personal, trabajadores o beneficiarios de un programa, no es para el estudiante
 SOLO_PERSONAL_TITULO = re.compile(
     r'(dirigid[oa]s? a|para) (los |las |sus |el |la )?(beneficiari|personal|servidor|funcionari|trabajador|productor|profesionales de la salud|internos|pensionist|serumistas)|'
@@ -130,7 +144,15 @@ def es_oportunidad(titulo, hoy=None):
     """¿Parece una beca, curso, programa o convocatoria de estudio (y no una plaza, un resultado o una nota de prensa)?"""
     if tipo_de(titulo) is None or NEGATIVO.search(titulo or '') or NOTICIA.search(sin_tildes(titulo or '')) or SOLO_PERSONAL_TITULO.search(sin_tildes(titulo or '')):
         return False
+    if not es_oferta(titulo):
+        return False
     return not (hoy and fecha_pasada_en_titulo(titulo, hoy))
+
+
+def es_oferta(titulo):
+    """¿El título ofrece algo a lo que se puede postular, o solo cuenta una noticia?"""
+    t = sin_tildes(titulo or '')
+    return bool(OFERTA.search(t)) and not AJENO.search(t)
 
 
 def area_de(texto):
@@ -192,6 +214,19 @@ def fechas_clave(texto, hoy):
     return sorted(futuras)
 
 
+def tiene_enlace_inscripcion(t):
+    """¿La página enlaza a dónde postular? Cuenta un formulario de Google o el sitio propio de una entidad (.gob.pe / .edu.pe), no gob.pe ni las redes."""
+    cuerpo = re.search(r'<main.*?</main>', t, re.S)
+    for enlace in re.findall(r'<a[^>]+href="(https?://[^"]+)"', cuerpo.group(0) if cuerpo else t):
+        p = urlsplit(html.unescape(enlace))
+        host = p.netloc.lower().removeprefix('www.')
+        if host == 'forms.gle' or (host == 'docs.google.com' and p.path.startswith('/forms')):
+            return True
+        if host != 'gob.pe' and host.endswith(('.gob.pe', '.edu.pe')) and not p.path.lower().endswith(('.pdf', '.jpg', '.png')):
+            return True
+    return False
+
+
 def leer_pagina(url, hoy):
     """Datos extra de la página de la oportunidad. Devuelve {} si no se pudo leer (no pasa nada: se usa solo el título)."""
     try:
@@ -217,6 +252,7 @@ def analizar_pagina(t, hoy):
         if m:
             datos['gratuito'] = False
             datos['costo'] = f'S/ {m.group(1)}'
+    datos['inscripcion'] = tiene_enlace_inscripcion(t)
     fechas = fechas_clave(texto, hoy)
     if fechas:
         datos['fechaLimite'] = fechas[0].isoformat()

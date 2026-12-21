@@ -115,6 +115,15 @@ def _leer(url, formulario, region, paginas, pausa):
     return (int(total.group(1)) if total else 0), total_paginas, ofertas
 
 
+def disponible():
+    """¿SERVIR responde desde esta conexión? (sin internet, o desde los servidores de GitHub, no responde)."""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(URL_OFERTAS, headers={'User-Agent': UA}), timeout=60) as r:
+            return 'javax.faces.ViewState' in r.read().decode('utf8', 'ignore')
+    except (OSError, ValueError):
+        return False
+
+
 def leer_region(codigo, paginas=3, pausa=5):
     """Ofertas laborales (CAS y otras) de una región, las que cierran más tarde primero."""
     return _leer(URL_OFERTAS, 'frmLstOfertsLabo', codigo, paginas, pausa)

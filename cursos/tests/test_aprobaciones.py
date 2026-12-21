@@ -100,6 +100,24 @@ class TestAprobaciones(unittest.TestCase):
         self.revisar()
         self.assertEqual(len(self.llamadas), 1)
 
+    def test_lo_completo_se_publica_solo_al_dia_siguiente_salvo_descarte(self):
+        d1, d2, d3 = (doc(n, fechaLimite='2026-10-30') for n in (1, 2, 3))
+        solas = {d1['enlaceOficial'], d2['enlaceOficial']}
+        ayer = date(2026, 10, 19)
+        aprobaciones.enviar_para_aprobar(self.tg, [d1, d2, d3], ayer, self.aqui, solas)
+        self.assertIn('Se publica solo mañana', self.tg.enviados[0][1])
+        self.assertNotIn('Se publica solo', self.tg.enviados[2][1])
+        self.tg.tocar(f"des:{aprobaciones.clave_de(d2['enlaceOficial'])}")
+        self.revisar()
+        self.assertEqual([v['estado'] for v in aprobaciones.cargar(self.aqui)['cursos'].values()], ['publicada', 'descartada', 'pendiente'])
+
+    def test_lo_completo_no_se_publica_el_mismo_dia_ni_si_ya_cerro(self):
+        d1, d2 = doc(1, fechaLimite='2026-10-30'), doc(2, fechaLimite='2026-10-19')
+        aprobaciones.enviar_para_aprobar(self.tg, [d1], HOY, self.aqui, {d1['enlaceOficial']})
+        aprobaciones.enviar_para_aprobar(self.tg, [d2], date(2026, 10, 18), self.aqui, {d2['enlaceOficial']})
+        self.revisar()
+        self.assertEqual({v['estado'] for v in aprobaciones.cargar(self.aqui)['cursos'].values()}, {'pendiente'})
+
     def test_solo_valen_los_toques_del_dueno(self):
         aprobaciones.enviar_para_aprobar(self.tg, [doc(1)], HOY, self.aqui)
         k = aprobaciones.clave_de(doc(1)['enlaceOficial'])

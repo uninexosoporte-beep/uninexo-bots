@@ -57,7 +57,9 @@ def publicar(cfg, env, carpeta_salida, hoy, ejecutar=subprocess.run):
             entorno[clave] = env[clave]
     try:
         r = ejecutar(comando, cwd=carpeta, env=entorno, capture_output=True, text=True,
-                     encoding='utf-8', errors='replace', timeout=TIEMPO_MAXIMO)
+                     encoding='utf-8', errors='replace', timeout=TIEMPO_MAXIMO,
+                     # sin ventana negra en Windows: si alguien la cierra, la publicación se corta a la mitad
+                     creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
     except subprocess.TimeoutExpired:
         return {'error': 'El publicador tardó más de 15 minutos.'}
     except OSError as e:

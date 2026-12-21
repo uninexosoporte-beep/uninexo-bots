@@ -30,6 +30,7 @@
   },
   "aprobacion_telegram": {
     "activa": true,
+    "publicar_completas": true,
     "proyecto": "D:/uninexo",
     "credenciales": "D:/uninexo-bot/.env",
     "dias_vigencia": 14
