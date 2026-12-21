@@ -74,7 +74,7 @@ def texto_cronograma(c):
     for f in c['cronograma']:
         cuando = fecha_corta(f['desde']) if f['desde'] == f['hasta'] else f'{fecha_corta(f["desde"])} al {fecha_corta(f["hasta"])}'
         lineas.append(f'• {e(f["que"])}: <b>{cuando}</b>')
-    lineas += ['', f'🔗 {pronabec.BECA18_URL}', 'Compáralo con la página. Con ✅ se publica en uninexo.link/preu/becas.']
+    lineas += ['', f'🔗 {pronabec.BECA18_URL}', '🤖 <b>Se publica solo mañana</b> en uninexo.link/preu/becas, salvo que toques ❌. Con ✅ sale ya.']
     return '\n'.join(lineas)
 
 
@@ -245,10 +245,11 @@ def aprobaciones(tg, estado, cfg, ejecutar=subprocess.run):
             p['estado'] = 'descartada'
             tg.responder_toque(cq['id'], '❌ Descartado.')
             tg.editar(p['mensaje'], texto_cronograma(p['datos']) + '\n\n❌ <b>Descartado</b>.')
-    # Lo no tocado en 21 días se da por no aprobado
-    if p and p.get('estado') == 'pendiente' and p.get('enviado', '9999') < (hoy_peru() - timedelta(days=int(cfg.get('dias_vigencia', 21)))).isoformat():
-        p['estado'] = 'vencida'
-        tg.editar(p['mensaje'], texto_cronograma(p['datos']) + '\n\n⌛ <b>Venció</b> sin respuesta: no se publicó.')
+    # 21/12/2026 (el dueño quiere todo automático): lo que nadie descartó en un día se publica solo. Solo llega aquí un
+    # cronograma con fechas legibles (es_publicable) y el publicador vuelve a validar la forma antes de escribir.
+    if p and p.get('estado') == 'pendiente' and cfg.get('publicar_solo', True) and p.get('enviado', '9999') < hoy_peru().isoformat():
+        p['estado'] = 'aprobada'
+        p['sola'] = True
     guardar_estado(estado)
     if p and p.get('estado') == 'aprobada':
         resultado, motivo = publicar(cfg, p['datos'], ejecutar)

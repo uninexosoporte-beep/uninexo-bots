@@ -111,6 +111,10 @@ class TestAprobaciones(unittest.TestCase):
         self.revisar()
         self.assertEqual([v['estado'] for v in aprobaciones.cargar(self.aqui)['cursos'].values()], ['publicada', 'descartada', 'pendiente'])
 
+    def test_lo_incompleto_avisa_que_se_descarta_solo(self):
+        aprobaciones.enviar_para_aprobar(self.tg, [doc(1)], HOY, self.aqui, frozenset(), 3)
+        self.assertIn('se descarta solo en 3 días', self.tg.enviados[0][1])
+
     def test_lo_completo_no_se_publica_el_mismo_dia_ni_si_ya_cerro(self):
         d1, d2 = doc(1, fechaLimite='2026-10-30'), doc(2, fechaLimite='2026-10-19')
         aprobaciones.enviar_para_aprobar(self.tg, [d1], HOY, self.aqui, {d1['enlaceOficial']})

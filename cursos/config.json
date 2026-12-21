@@ -33,6 +33,6 @@
     "publicar_completas": true,
     "proyecto": "D:/uninexo",
     "credenciales": "D:/uninexo-bot/.env",
-    "dias_vigencia": 14
+    "dias_vigencia": 3
   }
 }

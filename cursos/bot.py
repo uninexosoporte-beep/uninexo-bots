@@ -287,8 +287,9 @@ def correr(args):
         if con_botones and elegidos:
             # Cada curso con ✅ Publicar / ❌ Descartar (aprobaciones.py); los completos se publican solos al día siguiente
             tg.enviar(f'👇 <b>{len(elegidos)} cursos para revisar</b>. Los que tienen fecha y enlace de inscripción se publican solos mañana, salvo que toques ❌. Los demás esperan tu ✅.')
-            solas = {c['enlaceOficial'] for c in elegidos if seleccion.se_publica_solo(c)} if cfg['aprobacion_telegram'].get('publicar_completas') else set()
-            aprobaciones.enviar_para_aprobar(tg, [seleccion.documento(c, hoy) for c in elegidos], hoy, AQUI, solas)
+            solas = {c['enlaceOficial'] for c in elegidos if seleccion.se_publica_solo(c, hoy)} if cfg['aprobacion_telegram'].get('publicar_completas') else set()
+            aprobaciones.enviar_para_aprobar(tg, [seleccion.documento(c, hoy) for c in elegidos], hoy, AQUI, solas,
+                                             int(cfg['aprobacion_telegram'].get('dias_vigencia', 14)))
         elif ruta_json:
             tg.enviar_archivo(ruta_json, f'📎 {len(elegidos)} candidatas para importar con el botón «Importar del bot» de la sección Cursos (van a la cola de revisión).')
     except telegram.ErrorTelegram as e:

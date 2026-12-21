@@ -2,6 +2,7 @@
 import os
 import sys
 import unittest
+from datetime import date
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import clasificar  # noqa: E402
@@ -44,10 +45,11 @@ class Oferta(unittest.TestCase):
             self.assertFalse(clasificar.tiene_enlace_inscripcion(pagina(h)), h)
 
     def test_solo_lo_completo_se_publica_solo(self):
-        c = {'slug': 'oefa', 'fechaLimite': '2026-12-30', 'inscripcion': True}
-        self.assertTrue(seleccion.se_publica_solo(c))
-        for k, v in (('slug', ''), ('fechaLimite', None), ('inscripcion', False)):
-            self.assertFalse(seleccion.se_publica_solo({**c, k: v}), k)
+        hoy = date(2026, 12, 21)
+        c = {'slug': 'oefa', 'fechaLimite': '2026-12-30', 'inscripcion': False}
+        self.assertTrue(seleccion.se_publica_solo(c, hoy))  # sin enlace de inscripción también (21/12)
+        for k, v in (('slug', ''), ('fechaLimite', None), ('fechaLimite', '2026-12-21'), ('fechaLimite', '2027-09-01')):
+            self.assertFalse(seleccion.se_publica_solo({**c, k: v}, hoy), (k, v))
 
 
 if __name__ == '__main__':

@@ -1,7 +1,8 @@
 """Aprobación de cursos con un toque en Telegram (20/10/2026).
 
 1. Cada mañana el bot manda CADA curso candidato como un mensaje con dos botones: ✅ Publicar / ❌ Descartar.
-   Los que traen fecha límite y enlace de inscripción se publican solos al día siguiente, salvo que toques ❌ (config: publicar_completas).
+   Los que traen institución de gob.pe y fecha límite se publican solos al día siguiente, salvo que toques ❌ (config: publicar_completas).
+   Los demás esperan tu ✅ y, sin respuesta, se descartan solos a los `dias_vigencia` días (3).
 2. Cada 30 minutos (tarea «UniNexo Cursos Aprobaciones», o al empezar la corrida diaria) se leen los toques:
    · solo valen los que vienen del chat del dueño (TELEGRAM_CHAT_ID); los demás se ignoran;
    · ✅ → se publica en Cursos de uninexo.link con el publicador del proyecto (D:\\uninexo\\scripts\\publicar-cursos-bot.ts), que vuelve a
@@ -83,7 +84,7 @@ def texto_curso(doc):
     return '\n'.join(partes)
 
 
-def enviar_para_aprobar(tg, docs, hoy, aqui, solas=frozenset()):
+def enviar_para_aprobar(tg, docs, hoy, aqui, solas=frozenset(), dias=None):
     """Manda cada curso nuevo con sus botones. `solas` = enlaces que se publican solos al día siguiente. Devuelve cuántos mandó."""
     datos = cargar(aqui)
     enviados = 0
@@ -92,7 +93,8 @@ def enviar_para_aprobar(tg, docs, hoy, aqui, solas=frozenset()):
         if clave in datos['cursos']:
             continue  # ya se mandó (aprobado, descartado o pendiente): no se repite
         sola = doc.get('enlaceOficial') in solas
-        aviso = '\n\n🤖 <b>Se publica solo mañana</b>, salvo que toques ❌.' if sola else ''
+        aviso = ('\n\n🤖 <b>Se publica solo mañana</b>, salvo que toques ❌.' if sola
+                 else f'\n\n🕐 Le falta la fecha límite: solo se publica si tocas ✅. Si no, se descarta solo en {dias} días.' if dias else '')
         mid = tg.enviar_con_botones(texto_curso(doc) + aviso, [[('✅ Publicar', f'pub:{clave}'), ('❌ Descartar', f'des:{clave}')]])
         datos['cursos'][clave] = {'doc': doc, 'estado': 'pendiente', 'mensaje': mid, 'enviado': hoy.isoformat(), **({'sola': True} if sola else {})}
         enviados += 1

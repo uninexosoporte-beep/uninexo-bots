@@ -161,5 +161,28 @@ class Flujo(unittest.TestCase):
         self.assertEqual(estado['beca18']['pendiente']['estado'], 'descartada')
 
 
+    def _publicar_con(self, estado, toques, ejecutar):
+        with mock.patch.object(bot.telegram, 'cargar_env', return_value={'UNINEXO_BOT_PASSWORD': 'x'}), \
+                mock.patch.object(bot, 'comando_publicador', side_effect=lambda cfg, ruta: (['node', 'p.mjs', ruta], self.dir)):
+            return bot.aprobaciones(TelegramFalso(toques), estado, {}, ejecutar)
+
+    def test_sin_toques_se_publica_solo_al_dia_siguiente(self):
+        estado = self._con_pendiente()
+        ok = lambda cmd, **kw: types.SimpleNamespace(stdout='RESUMEN {"estado": "publicada"}', stderr='')  # noqa: E731
+        self._publicar_con(estado, [], lambda *a, **k: self.fail('el mismo día no se publica solo'))
+        self.assertEqual(estado['beca18']['pendiente']['estado'], 'pendiente')
+        estado['beca18']['pendiente']['enviado'] = '2020-01-01'
+        self._publicar_con(estado, [], ok)
+        self.assertEqual(estado['beca18']['pendiente']['estado'], 'publicada')
+
+    def test_un_descarte_siempre_gana_al_publicado_solo(self):
+        estado = self._con_pendiente()
+        estado['beca18']['pendiente']['enviado'] = '2020-01-01'
+        self._publicar_con(estado, [toque(1, 'b18des:abc')], lambda *a, **k: self.fail('no debía publicar'))
+        self.assertEqual(estado['beca18']['pendiente']['estado'], 'descartada')
+
+    def test_el_mensaje_avisa_que_se_publica_solo(self):
+        self.assertIn('Se publica solo mañana', bot.texto_cronograma(self._con_pendiente()['beca18']['pendiente']['datos']))
+
 if __name__ == '__main__':
     unittest.main()

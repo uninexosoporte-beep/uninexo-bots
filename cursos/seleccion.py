@@ -54,9 +54,14 @@ def candidato_desde(item, hoy, leer_pagina=True):
     return c
 
 
-def se_publica_solo(c):
-    """Completa y comprobable: institución de gob.pe, fecha límite y dónde inscribirse. Lo demás espera tu ✅."""
-    return bool(c['slug'] and c['fechaLimite'] and c.get('inscripcion'))
+def se_publica_solo(c, hoy=None):
+    """Comprobable: institución de gob.pe y fecha límite creíble (de mañana a 6 meses). Lo demás espera tu ✅ y, si no llega,
+    se descarta solo (21/12/2026: el dueño quiere todo automático). El enlace de inscripción ya no es obligatorio:
+    la página oficial del anuncio explica cómo inscribirse."""
+    if not (c['slug'] and c['fechaLimite']):
+        return False
+    hoy = hoy or date.today()
+    return (hoy + timedelta(days=1)).isoformat() <= c['fechaLimite'] <= (hoy + timedelta(days=180)).isoformat()
 
 
 def clave_titulo(c):

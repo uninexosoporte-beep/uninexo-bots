@@ -1,6 +1,7 @@
 # Bot Preu (uninexo.link/preu)
 
-Mantiene al día la sección **Preu** (para escolares que van a postular). **No publica nada solo.**
+Mantiene al día la sección **Preu** (para escolares que van a postular). Desde el 21/12/2026 el cronograma nuevo de Beca 18
+**se publica solo al día siguiente**, salvo que toques ❌ (`config.json` → `"publicar_solo": false` lo apaga).
 
 | Qué hace | Cuándo | Qué te llega por Telegram |
 |---|---|---|
@@ -13,7 +14,7 @@ Mantiene al día la sección **Preu** (para escolares que van a postular). **No 
 - La **primera corrida solo aprende** lo que hay (no avisa nada).
 - Con ✅, el cronograma se guarda en Firestore `preu_config/beca18` con la cuenta bot. La web lo muestra en hasta 6 horas
   (cada celular guarda una copia 6 h). Las reglas solo dejan a la cuenta bot escribir ESE documento, con la forma exacta.
-- Lo que no tocas en 21 días vence y no se publica.
+- Lo que no tocas se publica solo al día siguiente (antes vencía a los 21 días).
 
 ## Credenciales
 - Telegram: el **bot de Convocatorias** (en GitHub, el Secret `CONVOCATORIAS_ENV`; en la PC, un `.env` aquí con
