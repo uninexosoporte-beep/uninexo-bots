@@ -2051,7 +2051,7 @@
     "area": "Tecnología e Informática",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 258,
    "enviado": "2026-12-07"
   },
@@ -2069,7 +2069,7 @@
     "fechaLimite": "2026-12-31",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 259,
    "enviado": "2026-12-07"
   },
@@ -2086,7 +2086,7 @@
     "area": "Tecnología e Informática",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 260,
    "enviado": "2026-12-07"
   },
@@ -2103,7 +2103,7 @@
     "area": "Tecnología e Informática",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 264,
    "enviado": "2026-12-08"
   },
@@ -2121,7 +2121,7 @@
     "fechaLimite": "2026-12-10",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 265,
    "enviado": "2026-12-08"
   },
@@ -2138,7 +2138,7 @@
     "area": "Ciencias Básicas",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 266,
    "enviado": "2026-12-08"
   },
@@ -2154,7 +2154,7 @@
     "description": "UNSCH acredita y entrega credenciales a voluntarios universitarios - Noticias - Universidad Nacional San Cristóbal de Huamanga - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MINEDU UNSCH Noticias UNSCH acredita y entrega credenciales a volun Detectada automáticamente el 08/12/2026 en gob.pe (UNSCH), publicada el 07/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 267,
    "enviado": "2026-12-08"
   },
@@ -2170,7 +2170,7 @@
     "description": "Más de 9000 ayacuchanos han ganado una beca del Pronabec para seguir estudios profesionales - Noticias - Programa Nacional de Becas y Crédito Educativo - Plataforma del Estado Peruano Saltar a contenido principal Concursos vigentes por becas y créditos Pronabec Leer aviso completo Cerrar aviso Texto Detectada automáticamente el 10/12/2026 en gob.pe (PRONABEC), publicada el 09/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
     "area": "Tecnología e Informática"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 272,
    "enviado": "2026-12-10"
   },
@@ -2187,7 +2187,7 @@
     "area": "Ciencias Básicas",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 273,
    "enviado": "2026-12-10"
   },
@@ -2204,7 +2204,7 @@
     "area": "Derecho y Ciencias Políticas",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 274,
    "enviado": "2026-12-10"
   },
@@ -2220,7 +2220,7 @@
     "description": "Fiscalía de Familia de VMT dictó charla sobre prevención en conductas de riesgo en adolescentes e infracciones a la ley penal - Noticias - Ministerio Público Fiscalía de la Nación - Plataforma del Estado Peruano Saltar a contenido principal Canales Atención Leer aviso completo Cerrar aviso Texto de Detectada automáticamente el 10/12/2026 en gob.pe (MPFN), publicada el 10/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 275,
    "enviado": "2026-12-10"
   },
@@ -2237,7 +2237,7 @@
     "area": "Tecnología e Informática",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 276,
    "enviado": "2026-12-10"
   },
@@ -2255,7 +2255,7 @@
     "fechaLimite": "2026-12-17",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 280,
    "enviado": "2026-12-11"
   },
@@ -2271,7 +2271,7 @@
     "description": "Cusco: PAE concluyen jornadas de capacitación en EduCunas de los distritos de Santiago y San Sebastián - Noticias - Programa de Alimentación Escolar - PAE - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MIDIS PAE Noticias Cusco: PAE concluyen Detectada automáticamente el 11/12/2026 en gob.pe (PAE), publicada el 11/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
     "area": "Tecnología e Informática"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 281,
    "enviado": "2026-12-11"
   },
@@ -2288,7 +2288,7 @@
     "area": "Ciencias Sociales y Humanidades",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 282,
    "enviado": "2026-12-11"
   },
@@ -2304,7 +2304,7 @@
     "description": "SENAMHI inspecciona radar meteorológico y desarrolla taller “La Ruta de El Niño” en Ica para fortalecer la prevención frente a las lluvias - Noticias - Servicio Nacional de Meteorología e Hidrología del Perú - Plataforma del Estado Peruano Saltar a contenido principal Infórmate sobre el Fenómeno El Detectada automáticamente el 11/12/2026 en gob.pe (SENAMHI), publicada el 11/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
     "costoTexto": "S/ 70"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 283,
    "enviado": "2026-12-11"
   },
@@ -2321,7 +2321,7 @@
     "area": "Agropecuaria y Ambiente",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 288,
    "enviado": "2026-12-13"
   },
@@ -2339,7 +2339,7 @@
     "fechaLimite": "2026-12-17",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 292,
    "enviado": "2026-12-14"
   },
@@ -2356,7 +2356,7 @@
     "costoTexto": "Por confirmar",
     "modalidad": "hibrido"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 293,
    "enviado": "2026-12-14"
   },
@@ -2373,7 +2373,7 @@
     "area": "Tecnología e Informática",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 294,
    "enviado": "2026-12-14"
   },
@@ -2390,7 +2390,7 @@
     "area": "Arquitectura y Construcción",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 298,
    "enviado": "2026-12-15"
   },
@@ -2408,7 +2408,7 @@
     "costoTexto": "Por confirmar",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 299,
    "enviado": "2026-12-15"
   },
@@ -2425,7 +2425,7 @@
     "area": "Agropecuaria y Ambiente",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 300,
    "enviado": "2026-12-15"
   },
@@ -2442,7 +2442,7 @@
     "area": "Economía",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 301,
    "enviado": "2026-12-15"
   },
@@ -2459,7 +2459,7 @@
     "area": "Agropecuaria y Ambiente",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 302,
    "enviado": "2026-12-15"
   },
@@ -2476,7 +2476,7 @@
     "area": "Tecnología e Informática",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 303,
    "enviado": "2026-12-15"
   },
@@ -2493,7 +2493,7 @@
     "area": "Salud",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 304,
    "enviado": "2026-12-15"
   },
@@ -2509,7 +2509,7 @@
     "description": "UNA Puno y PRONABEC acuerdan reforzar becas para estudiantes puneños - Noticias - Universidad Nacional del Altiplano - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MINEDU UNAP Noticias UNA Puno y PRONABEC acuerdan reforzar becas para estudia Detectada automáticamente el 16/12/2026 en gob.pe (UNAP), publicada el 15/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 308,
    "enviado": "2026-12-16"
   },
@@ -2527,7 +2527,7 @@
     "costoTexto": "Por confirmar",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 309,
    "enviado": "2026-12-16"
   },
@@ -2544,7 +2544,7 @@
     "area": "Arquitectura y Construcción",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 313,
    "enviado": "2026-12-17"
   },
@@ -2561,7 +2561,7 @@
     "area": "Empleabilidad y Desarrollo Personal",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 314,
    "enviado": "2026-12-17"
   },
@@ -2578,7 +2578,7 @@
     "area": "Tecnología e Informática",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 315,
    "enviado": "2026-12-17"
   },
