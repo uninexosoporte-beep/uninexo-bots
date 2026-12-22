@@ -2596,7 +2596,7 @@
     "fechaLimite": "2027-01-15",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 319,
    "enviado": "2026-12-18"
   },
@@ -2613,7 +2613,7 @@
     "area": "Arquitectura y Construcción",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 320,
    "enviado": "2026-12-18"
   },
@@ -2629,7 +2629,7 @@
     "description": "Embajada del Perú en Japón organiza nueva edición del taller “Pisco is Peru” para bares y restaurantes de Tokio - Noticias - Ministerio de Relaciones Exteriores - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado RREE Noticias Embajada del Perú e Detectada automáticamente el 18/12/2026 en gob.pe (Cancillería), publicada el 17/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 321,
    "enviado": "2026-12-18"
   },
