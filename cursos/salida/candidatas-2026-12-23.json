@@ -1,0 +1,26 @@
+[
+  {
+    "name": "China ofrece becas de posgrado a peruanos",
+    "career": "Tecnología e Informática",
+    "region": "Todo el país",
+    "tipo": "beca",
+    "enlaceOficial": "https://www.gob.pe/institucion/pronabec/noticias/1491239-china-ofrece-becas-de-posgrado-a-peruanos",
+    "institucion": "PRONABEC",
+    "gratuito": true,
+    "description": "China ofrece becas de posgrado a peruanos - Noticias - Programa Nacional de Becas y Crédito Educativo - Plataforma del Estado Peruano Saltar a contenido principal Concursos vigentes por becas y créditos Pronabec Leer aviso completo Cerrar aviso Texto de búsqueda en gob.pe Inicio El Estado MINEDU PRO Detectada automáticamente el 23/12/2026 en gob.pe (PRONABEC), publicada el 22/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Tecnología e Informática",
+    "fechaLimite": "2027-01-28",
+    "modalidad": "virtual"
+  },
+  {
+    "name": "Escuela Electoral del JNE convoca a conferencia virtual sobre gobernanza regional y ciudadanía",
+    "career": "Todas las carreras",
+    "region": "Todo el país",
+    "tipo": "webinar",
+    "enlaceOficial": "https://www.gob.pe/institucion/jne/noticias/1491382-escuela-electoral-del-jne-convoca-a-conferencia-virtual-sobre-gobernanza-regional-y-ciudadania",
+    "institucion": "JNE",
+    "gratuito": true,
+    "description": "Escuela Electoral del JNE convoca a conferencia virtual sobre gobernanza regional y ciudadanía - Noticias - Jurado Nacional de Elecciones - Plataforma del Estado Peruano Saltar a contenido principal El JNE asume la vicepresidencia de la Asociación Mundial de Organismos Electorales (2026-2028) Leer a Detectada automáticamente el 23/12/2026 en gob.pe (JNE), publicada el 22/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "modalidad": "virtual"
+  }
+]
