@@ -2746,7 +2746,7 @@
     "area": "Ingeniería",
     "costoTexto": "Por confirmar"
    },
-   "estado": "pendiente",
+   "estado": "vencida",
    "mensaje": 334,
    "enviado": "2026-12-20"
   },
@@ -2764,7 +2764,7 @@
     "fechaLimite": "2027-01-28",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "publicada",
    "mensaje": 340,
    "enviado": "2026-12-23",
    "sola": true
