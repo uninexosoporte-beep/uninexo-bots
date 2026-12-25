@@ -2784,6 +2784,23 @@
    "estado": "pendiente",
    "mensaje": 341,
    "enviado": "2026-12-23"
+  },
+  "2209f49c68a5": {
+   "doc": {
+    "name": "Empieza el 2027 mejor preparado para el trabajo con los 204 cursos gratuitos de CAPACÍTA-T 2.0 del MTPE",
+    "career": "Empleabilidad y Desarrollo Personal",
+    "region": "Todo el país",
+    "tipo": "curso",
+    "enlaceOficial": "https://www.gob.pe/institucion/mtpe/noticias/1491927-empieza-el-2027-mejor-preparado-para-el-trabajo-con-los-204-cursos-gratuitos-de-capacita-t-2-0-del-mtpe",
+    "institucion": "Ministerio de Trabajo (MTPE)",
+    "gratuito": true,
+    "description": "Empieza el 2027 mejor preparado para el trabajo con los 204 cursos gratuitos de CAPACÍTA-T 2.0 del MTPE - Noticias - Ministerio de Trabajo y Promoción del Empleo - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MTPE Noticias Empieza el 2027 me Detectada automáticamente el 25/12/2026 en gob.pe (Ministerio de Trabajo (MTPE)), publicada el 24/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Empleabilidad y Desarrollo Personal",
+    "modalidad": "virtual"
+   },
+   "estado": "pendiente",
+   "mensaje": 347,
+   "enviado": "2026-12-25"
   }
  }
 }
