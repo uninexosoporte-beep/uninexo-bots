@@ -1,7 +1,43 @@
 {
  "beca18": {
-  "firma": "a0f4f067e7ae",
-  "pendiente": null
+  "firma": "e874cf5ee425",
+  "pendiente": {
+   "clave": "e874cf5ee425",
+   "datos": {
+    "convocatoria": "Convocatoria 2027",
+    "cronograma": [
+     {
+      "que": "Postulación para la Selección",
+      "desde": "2027-01-07",
+      "hasta": "2027-02-25"
+     },
+     {
+      "que": "Subsanación de la postulación",
+      "desde": "2027-02-15",
+      "hasta": "2027-03-08"
+     },
+     {
+      "que": "Publicación de seleccionados",
+      "desde": "2027-03-22",
+      "hasta": "2027-03-22"
+     },
+     {
+      "que": "Aceptación de la beca",
+      "desde": "2027-03-23",
+      "hasta": "2027-03-29"
+     },
+     {
+      "que": "Publicación de becarios",
+      "desde": "2027-03-30",
+      "hasta": "2027-03-30"
+     }
+    ],
+    "revisado": "2026-12-28"
+   },
+   "estado": "pendiente",
+   "mensaje": 141,
+   "enviado": "2026-12-28"
+  }
  },
  "concursos": [
   "https://www.pronabec.gob.pe/beca-18/",
@@ -17,7 +53,7 @@
    "avisado": false
   },
   "https://www.sunedu.gob.pe/lista-de-universidades-licenciadas/": {
-   "fallos": 3,
+   "fallos": 4,
    "avisado": true
   },
   "https://ponteencarrera.minedu.gob.pe/": {
@@ -29,7 +65,7 @@
    "avisado": false
   },
   "https://www.uni.edu.pe": {
-   "fallos": 9,
+   "fallos": 10,
    "avisado": true
   },
   "https://www.lamolina.edu.pe": {
@@ -81,7 +117,7 @@
    "avisado": false
   },
   "https://www.up.edu.pe": {
-   "fallos": 9,
+   "fallos": 10,
    "avisado": true
   },
   "https://cayetano.edu.pe": {
@@ -93,11 +129,11 @@
    "avisado": false
   },
   "https://www.usil.edu.pe": {
-   "fallos": 9,
+   "fallos": 10,
    "avisado": true
   },
   "https://www.usmp.edu.pe": {
-   "fallos": 9,
+   "fallos": 10,
    "avisado": true
   },
   "https://www.utp.edu.pe": {
@@ -110,6 +146,6 @@
   }
  },
  "offset": 0,
- "ultima_semanal": "2026-12-21",
+ "ultima_semanal": "2026-12-28",
  "aviso_error": null
 }
