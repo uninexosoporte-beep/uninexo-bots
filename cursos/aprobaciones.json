@@ -2815,7 +2815,7 @@
     "fechaLimite": "2027-02-08",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "publicada",
    "mensaje": 354,
    "enviado": "2026-12-29",
    "sola": true
@@ -2833,7 +2833,7 @@
     "fechaLimite": "2027-02-08",
     "modalidad": "virtual"
    },
-   "estado": "pendiente",
+   "estado": "publicada",
    "mensaje": 355,
    "enviado": "2026-12-29",
    "sola": true
