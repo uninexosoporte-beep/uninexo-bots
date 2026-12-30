@@ -2853,6 +2853,25 @@
    "estado": "pendiente",
    "mensaje": 356,
    "enviado": "2026-12-29"
+  },
+  "bce835060639": {
+   "doc": {
+    "name": "Universidad China de Hong Kong ofrece becas de pregrado a jóvenes peruanos",
+    "career": "Tecnología e Informática",
+    "region": "Todo el país",
+    "tipo": "beca",
+    "enlaceOficial": "https://www.gob.pe/institucion/pronabec/noticias/1492796-universidad-china-de-hong-kong-ofrece-becas-de-pregrado-a-jovenes-peruanos",
+    "institucion": "PRONABEC",
+    "gratuito": true,
+    "description": "Universidad China de Hong Kong ofrece becas de pregrado a jóvenes peruanos - Noticias - Programa Nacional de Becas y Crédito Educativo - Plataforma del Estado Peruano Saltar a contenido principal Concursos vigentes por becas y créditos Pronabec Leer aviso completo Cerrar aviso Texto de búsqueda en g Detectada automáticamente el 30/12/2026 en gob.pe (PRONABEC), publicada el 29/12/2026. Revisa las bases en la página oficial antes de aprobarla.",
+    "area": "Tecnología e Informática",
+    "fechaLimite": "2027-01-07",
+    "modalidad": "hibrido"
+   },
+   "estado": "pendiente",
+   "mensaje": 360,
+   "enviado": "2026-12-30",
+   "sola": true
   }
  }
 }
